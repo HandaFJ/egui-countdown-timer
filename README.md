@@ -1,5 +1,7 @@
 # egui Countdown Timer(カウントダウンタイマー)
 
+<img width="472" height="644" alt="app" src="https://github.com/user-attachments/assets/a8f7397d-f065-4532-8937-d57f57bcea6d" />
+
 Rust と egui で作った、スライダー操作と円グラフ表示に対応したカウントダウンタイマーです。残り時間に応じて円グラフが削れていき、終了時に画面内の通知バナーと背景点滅でお知らせします。
 
 ## 主な機能
